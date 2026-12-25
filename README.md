@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Ezekiel Uwagbale 👋
 
-<!--
-**Ezekiel-Uwagbale/Ezekiel-Uwagbale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Backend Developer
 
-Here are some ideas to get you started:
+I am transitioning from Marine Engineering into software
+development, with a focus on building reliable and
+maintainable backend applications using Java.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Building a strong foundation in Core Java.
+- Learning Object-Oriented Programming, arrays,
+  data structures and problem-solving.
+- Practising software testing with JUnit.
+- Building practical projects to strengthen my
+  software engineering skills.
+
+## Technologies and Tools
+
+- Java
+- Git and GitHub
+- JUnit
+- Linux
+- JavaScript
+- Python
+
+## Currently Learning
+
+- Java arrays and multidimensional arrays
+- Java Collections and data structures
+- Object-Oriented Programming
+- Test-Driven Development (TDD)
+
+## Future Learning Goals
+
+- SQL and PostgreSQL
+- JDBC
+- Spring Boot
+- REST APIs
+- Spring Security
+- Docker and CI/CD
+
+## Connect With Me
+
+I am open to connecting with developers, backend
+engineers, mentors and software engineering
+professionals in Nigeria and internationally.
