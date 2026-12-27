@@ -40,6 +40,16 @@ maintainable backend applications using Java.
 - Spring Security
 - Docker and CI/CD
 
+## 📂 Featured Repository
+
+### Core Java Practice
+
+A collection of Core Java exercises and practical programs documenting my journey toward becoming a Java Backend Developer.
+
+The repository covers Java fundamentals, methods, arrays, multidimensional arrays, and problem-solving.
+
+[Explore my Core Java Practice repository](https://github.com/Ezekiel-Uwagbale/core-java-practice)
+
 ## Connect With Me
 
 I am open to connecting with developers, backend
